@@ -1,0 +1,98 @@
+#profileImg {
+    margin-top: 150px;
+}
+
+#boutMePage {
+    border: solid 2px white;
+    border-radius: 25px;
+    margin-top: 100px;
+}
+
+#slideShowNext {
+    color: black;
+}
+
+#slideShowPrev {
+    color: black;
+}
+
+.IC {
+    height: 25px;
+}
+
+    .IC:hover {
+        background-color: hsla(0, 0%, 98%, 0.35);
+    }
+
+#pro1 {
+    border: solid 2px whitesmoke;
+    padding: 20px;
+    Border-radius: 25px
+}
+
+.gitP {
+    height: 50px;
+}
+
+#contact {
+    margin-top: 25px;
+}
+
+#BorderC {
+    text-align: center;
+    border: solid 2px whitesmoke;
+    padding: 25px;
+    border-radius: 25px;
+    margin-top: 150px;
+    margin-bottom: 50px
+}
+
+.formbox {
+    border-radius: 20px;
+    padding: 7px;
+    margin-bottom: 6px;
+}
+
+#name {
+    border-radius: 50px;
+}
+
+#submit {
+    border-radius: 25px;
+    background-color: thistle;
+}
+
+footer {
+    footer
+
+{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    z-index: 100;
+}
+
+}
+
+@media only screen and (max-width: 750px) {
+    #profileImg {
+        margin-top: 25px;
+    }
+
+    #ProfileImgSize {
+        height: 100px;
+    }
+}
+
+@media only screen and (max-width:500px) {
+    #profileImg {
+        margin-top: 10px;
+    }
+
+    #ProfileImgSize {
+        height: 50px;
+    }
+}

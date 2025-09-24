@@ -1,0 +1,110 @@
+﻿@page
+@model CaPort.Pages.ContactModel
+@{
+    Layout = null;
+}
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CAPortfolio</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/CAPortfolio.styles.css" asp-append-version="true" />
+    <link rel="icon" href="img/mdb-favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" />
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <script src="https://smtpjs.com/v3/smtp.js"></script>
+</head>
+<body class="bg-dark">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-dark">
+        <div class="container-fluid">
+            <button data-mdb-collapse-init
+                    class="navbar-toggler"
+                    type="button"
+                    data-mdb-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <a class="navbar-brand mt-2 mt-lg-0" href="#Top">
+                    <i class="fas fa-angles-up"></i>
+                </a>
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" asp-page="/Index">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-page="/Contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="d-flex align-items-center">
+                <a class="text-reset me-3" href="https://github.com/egg1104">
+                    <img class="IC" src="img/Icons/github-mark/github-mark-white.png" alt="git">
+                </a>
+                <a class=" text-reset me-3" href="https://www.linkedin.com/in/cadyn-eggleston-7a124b22a/">
+                    <img class="IC" src="img/Icons/LinkedIn-Logos/LI-In-Bug.png" alt="linked">
+                </a>
+                <div class="dropdown">
+                    <a data-mdb-dropdown-init
+                       class="dropdown-toggle d-flex align-items-center hidden-arrow"
+                       href="#"
+                       id="navbarDropdownMenuAvatar"
+                       role="button"
+                       aria-expanded="false">
+                        <img src="https://mdbcdn.b-cdn.net/img/new/avatars/2.webp"
+                             class="rounded-circle"
+                             height="25"
+                             alt="Black and White Portrait of a Man"
+                             loading="lazy" />
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end"
+                        aria-labelledby="navbarDropdownMenuAvatar">
+                        <li>
+                            <a class="dropdown-item" href="#">GitHub</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="#">Linked in</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar -->
+
+    <div class="container d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+        <div class="card shadow-lg p-4 bg-light" style="width: 100%; max-width: 500px;">
+            <h2 class="text-center mb-4 text-dark">Contact Me</h2>
+            <form method="post">
+                <div class="mb-3">
+                    <input type="text" class="form-control text-center" name="FirstName" id="FirstName" placeholder="First Name" />
+                </div>
+                <div class="mb-3">
+                    <input type="text" class="form-control text-center" name="LastName" id="LastName" placeholder="Last Name" />
+                </div>
+                <div class="mb-3">
+                    <input type="email" class="form-control text-center" name="Email" id="Email" placeholder="Email" />
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control text-center" name="Message" id="Message" rows="4" placeholder="Message"></textarea>
+                </div>
+                <div class="d-grid">
+                    <input type="submit" class="btn btn-primary btn-block" value="Submit" />
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
